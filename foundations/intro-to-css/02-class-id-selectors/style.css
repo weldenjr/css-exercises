@@ -1,1 +1,24 @@
-/* Add CSS Styling */
+
+#number2 {
+    color: blue;
+    font-size: 36px;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+    font-weight: 600;
+}
+
+#number4 {
+    color: black;
+    background-color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.odd {
+    background-color: pink;
+    font-weight: 500;
+}
+
+.odd.cooler {
+    font-size: 24px;
+    font-weight: 700;
+}
